@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1"><stop offset="0%" stop-color="#0F172A" stop-opacity="1"/><stop offset="100%" stop-color="#0EA5A4" stop-opacity="1"/></linearGradient>
+  </defs>
+  <rect width="600" height="360" rx="16" fill="url(#g1)" />
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-size="28" font-family="Vazirmatn, Arial" fill="#fff">تصویر تور</text>
+</svg>
